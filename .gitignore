@@ -2,3 +2,12 @@
 __pycache__/
 *.pyc
 download_history.json
+settings.json
+*.log
+*.log.*
+build/
+dist/
+*.spec
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
